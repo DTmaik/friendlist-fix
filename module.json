@@ -1,0 +1,15 @@
+{
+    "name": "friendlist-fix",
+    "author": "Regini, DTmaik",
+    "description": "Fixes the friend list crash / freeze and shows who is online.",
+    "version": "1.1",
+    "options": {
+        "guiName": "Friendlist Fix",
+        "reloadable": true
+    },
+    "servers": [
+        "https://raw.githubusercontent.com/DTmaik/friendlist-fix/main/"
+    ],
+    "supportUrl": "https://github.com/DTmaik/friendlist-fix/issues",
+    "disableAutoUpdate": false
+}
